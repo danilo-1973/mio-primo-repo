@@ -1,6 +1,6 @@
 # mio-primo-repo
 
-Questo e il mio primo repository su GitHub.
+Questo è il mio primo repository su GitHub.
 
 ## Come contribuire
 
